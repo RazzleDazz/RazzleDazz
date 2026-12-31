@@ -13,7 +13,7 @@ Oklahoma City, OK (Open to Remote) · [zerodayfixes.com](https://zerodayfixes.co
 
 ---
 
-### Featured Project — [`RazzleDazz/Ghost`](https://github.com/RazzleDazz/Ghost) (`v0.3.0`)
+### Featured Project — [`RazzleDazz/Ghost`](https://github.com/RazzleDazz/Ghost) (`v0.4.0`)
 
 A zero-dependency Python security auditor and structured AI bridge engineered for Android ARM64 (Termux) and Linux:
 
@@ -22,9 +22,9 @@ A zero-dependency Python security auditor and structured AI bridge engineered fo
 | **Tamper-Evident Audit Log** | SQLite WAL + SHA-256 hash chain (`agent.py --verify-chain`) |
 | **Android 15 Resilience** | Rootless `/proc/net` + privacy-safe `ip`/`ifconfig` fallback & battery throttling |
 | **Baseline Drift & Digests** | Configuration diffing (`--diff-baseline`) + Markdown/JSON digests (`maintenance.py`) |
-| **Allowlisted AI Bridge** | 7 read-only/maintenance tools via Gemini function calling (`autonomous_bridge.py`) |
+| **Allowlisted AI Bridge** | 7 read-only/maintenance tools via Gemini API or 100% offline local Ollama (`autonomous_bridge.py`) |
 | **Zero Trust Edge Check** | Loopback-only `127.0.0.1:8787` receiver + Cloudflare Access edge probe (`zero_trust_check.py`) |
-| **Offline CI & Static Safety** | 44 mocked `pytest` tests across Python 3.10 / 3.12 / 3.14 + 0-finding AST scanner |
+| **Offline CI & Release Kit** | 48 mocked `pytest` tests across Python 3.10 / 3.12 / 3.14, 0-finding AST scan, automated `.tar.gz` + `SHA256SUMS` releases |
 
 ---
 
